@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
-  "sha256": "b53430c3be2aef1a8905530b75b7ae4355e70414bc583f559b473b22b62f7ea4",
-  "notes": "Correção de autenticação Cloudflare com consulta direta das chaves públicas, carregamento seguro da interface e canal de atualizações. Testes de acesso, saldo e recuperação validados."
+  "version": "1.1.0",
+  "sha256": "2385ae871d889024365c1b1262147ed868a80ef1bd2e21ca7ddd6f75efeadb9d",
+  "notes": "Investments: poupança, previdência privada, renda fixa, títulos públicos, fundos, ações/ETFs e outras aplicações. Saldo por instituição, atualizações datadas e integração ao patrimônio. Ledger e extrato bancário: meio de pagamento (Pix, crédito, débito, transferência, boleto, dinheiro e outros), preservando registros antigos."
 }
