@@ -1,0 +1,5 @@
+{
+  "version": "1.0.1",
+  "sha256": "b53430c3be2aef1a8905530b75b7ae4355e70414bc583f559b473b22b62f7ea4",
+  "notes": "Correção de autenticação Cloudflare com consulta direta das chaves públicas, carregamento seguro da interface e canal de atualizações. Testes de acesso, saldo e recuperação validados."
+}
