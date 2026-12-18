@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "sha256": "b78c7359431a7f78530009bc9155358818744750882eea1fe732be6b2680c454",
-  "notes": "Backups: conexão independente com Google Drive privado via receptor configurado pelo proprietário. Arquivos financeiros cifrados, confirmação de recebimento, agendamento diário e recuperação autenticada; conexão real requer configuração de cada instalação."
+  "version": "1.4.0",
+  "sha256": "da17bc9cfef2cd52723ff8d9ea5bb86086ce4d68a932b29643598047a194af2b",
+  "notes": "Português e inglês, patrimônio imobiliário com valorização e depreciação históricas, e conexão opcional ao Google Drive. Backup cifrado existente preservado. A instalação é independente e requer aprovação do proprietário."
 }
