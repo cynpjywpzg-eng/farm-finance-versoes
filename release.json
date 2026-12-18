@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "sha256": "da17bc9cfef2cd52723ff8d9ea5bb86086ce4d68a932b29643598047a194af2b",
-  "notes": "Português e inglês, patrimônio imobiliário com valorização e depreciação históricas, e conexão opcional ao Google Drive. Backup cifrado existente preservado. A instalação é independente e requer aprovação do proprietário."
+  "version": "1.4.1",
+  "sha256": "a2a0f023bd441350dc9379fdd1d3e56a34a4053b00cdd95cb18f8a7a3b43082b",
+  "notes": "Suporte opcional a um segundo endereço protegido, sem alterar permissões ou dados financeiros. O login do Google retorna ao domínio de origem; a conexão existente permanece preservada. A publicação requer aprovação do proprietário."
 }
