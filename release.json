@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
-  "sha256": "a2a0f023bd441350dc9379fdd1d3e56a34a4053b00cdd95cb18f8a7a3b43082b",
-  "notes": "Suporte opcional a um segundo endereço protegido, sem alterar permissões ou dados financeiros. O login do Google retorna ao domínio de origem; a conexão existente permanece preservada. A publicação requer aprovação do proprietário."
+  "version": "1.5.0",
+  "sha256": "2c200ca5b26b2dd1eab715efc802661ac327eb9b36c44b3989abf8fd101519ee",
+  "notes": "Instalação como aplicativo web no celular ou computador, com ícones próprios, instruções em português e inglês e aviso de falta de conexão. Consultas e lançamentos exigem internet. Sem mudanças no banco ou nos backups."
 }
