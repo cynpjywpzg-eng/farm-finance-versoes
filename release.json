@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "sha256": "2c200ca5b26b2dd1eab715efc802661ac327eb9b36c44b3989abf8fd101519ee",
-  "notes": "Instalação como aplicativo web no celular ou computador, com ícones próprios, instruções em português e inglês e aviso de falta de conexão. Consultas e lançamentos exigem internet. Sem mudanças no banco ou nos backups."
+  "version": "1.6.0",
+  "sha256": "e78120e42788c4a44b0be6d5a12c406e620cf7a09f26f340d02d7ae4b4d14149",
+  "notes": "Lançamentos em lote no modo planilha: até 100 registros por vez, seleção de tipo, conta, pagamento e situação, categorias pesquisáveis, padrões reutilizáveis e colagem de células do Excel. Salvamento conjunto com validação e auditoria. Assistente financeiro opcional, habilitado somente mediante configuração e autorização de cada instalação; não depende dele o lançamento em lote. Aviso para aprovação do proprietário; não instala automaticamente. Hash SHA-256 do código do Worker homologado."
 }
